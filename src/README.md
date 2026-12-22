@@ -1,3 +1,3 @@
-# Future Plans
-- Wispcraft support for Eaglercraft JavaScript clients
+# To-Do list
+- ~~Wispcraft support for Eaglercraft JavaScript clients~~
 - Making my own MC server
