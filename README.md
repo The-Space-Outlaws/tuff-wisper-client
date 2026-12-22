@@ -7,4 +7,5 @@ Wispcraft inside of Tuff Client!
 This project would not have existed without these people/groups
 - [Mercury Workshop](https://github.com/MercuryWorkshop)
 - [Tuff Network developers & the group](https://github.com/TuffNetwork)
-
+## Notes
+If you are a developer of eaglercraft please make the JavaScript version of eaglercraft be available.
