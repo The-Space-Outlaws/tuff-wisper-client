@@ -1,2 +1,6 @@
 # tuff-wisper-client
-Wispcraft inside of Tuff Client
+Wispcraft inside of Tuff Client!
+## Credits
+This project would not have existed without these people/groups
+- [Mercury Workshop](https://github.com/MercuryWorkshop)
+
