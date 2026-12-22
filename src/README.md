@@ -1,3 +1,7 @@
 # To-Do list
 - ~~Wispcraft support for Eaglercraft JavaScript clients~~
 - Making my own MC server
+
+## Issues
+- For some users the WASM versions of Tuff Clients are blocked for them.
+
