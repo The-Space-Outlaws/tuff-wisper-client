@@ -1,7 +1,7 @@
 # tuff-wisper-client
 Wispcraft inside of Tuff Client!
 
-![memeee](src/assets/IMG_2214.gif)
+![memeee](src/assets/IMG_2215.gif)
 
 ## Credits
 This project would not have existed without these people/groups
