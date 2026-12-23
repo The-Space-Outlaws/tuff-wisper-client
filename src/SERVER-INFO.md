@@ -1,6 +1,7 @@
 ## Server Info(for 26.3)
-- Address:
-spaceoutlawz.falixsrv.me
-- Alternative address: spaceoutlawz.seedloaf.gg
+- Main Addresses:
+wss://spaceoutlawz.falixsrv.me
+- Alternative addresses: wss://spaceoutlawz.seedloaf.gg
+wss://spaceoutlawz.minekeep.gg
 ### Plans
 - LAN or WAN party!!!!
