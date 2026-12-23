@@ -3,7 +3,7 @@
 - ~~Making our own MC server~~
 
 ## Issues
-- For some users the WASM versions of Tuff Clients are blocked for them.
+- For some users the WASM versions of Tuff Client or regular versions of eaglercraft are blocked for them.
 ### Fixes
 - Added Wispcraft js for the Tuff Client(26.3)
 ## Verisons
