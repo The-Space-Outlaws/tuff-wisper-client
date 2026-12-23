@@ -3,5 +3,6 @@
 wss://spaceoutlawz.falixsrv.me
 - Alternative addresses: wss://spaceoutlawz.seedloaf.gg
 wss://spaceoutlawz.minekeep.gg
+wss://spaceoutlaws.minekeep.gg
 ### Plans
 - LAN or WAN party!!!!
