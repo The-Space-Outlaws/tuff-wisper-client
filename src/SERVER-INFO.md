@@ -6,3 +6,5 @@ wss://spaceoutlawz.minekeep.gg
 wss://spaceoutlaws.minekeep.gg
 ### Plans
 - LAN or WAN party!!!!
+## Server Info(for 1.12)
+- spaceoutlawzsvr.minekeep.gg
