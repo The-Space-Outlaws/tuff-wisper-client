@@ -10,6 +10,7 @@
 - 26.3(Tuff Client)
 - 26.3(Wisp Tuff Client WASM) 
 - 26.3(Wisp Tuff Client JavaScript)
+- 26.3(Wispercraft WASM)
 - 26.2(eaglercraft)
 - 26.2(wispcraft)
 - 1.12(eaglercraft)
