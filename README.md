@@ -10,3 +10,4 @@ This project would not have existed without these people/groups
 - [AstroBunnyStar](https://github.com/AstroBunnyStar)
 ## Notes
 If you are a developer of eaglercraft, please make the JavaScript version of eaglercraft be available.
+We also have this same exact repo on codeberg!
