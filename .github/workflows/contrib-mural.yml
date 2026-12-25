@@ -1,0 +1,2 @@
+- name: Contributor Mural
+ uses: crystal-actions/contributor-mural@v1.8.0
