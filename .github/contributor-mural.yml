@@ -5,12 +5,14 @@ users:
   - login: entraptadoeztech
     name: Entraptadoeztechhh
     role: dev/creator of project
-
+    
+style: grid
+grid:
+  columns: 6
+  avatar_size: 64
+  shape: circle
+  show_names: true
+  
 exclude:
   - dependabot[bot]
-  
-style: voronoi
-voronoi:
-  width: 480
-  cell_size: 120
-  gap: 4
+
