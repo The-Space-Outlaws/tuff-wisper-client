@@ -1,2 +1,0 @@
-- name: Send Push Notification
-  uses: techulus/push-github-action@1.2.1
