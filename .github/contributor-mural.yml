@@ -4,7 +4,7 @@ contributors:
 users:
   - login: entraptadoeztech
     name: Entraptadoeztechhh
-    role: Dev/creator of project
+    role: dev/creator of project
 
 exclude:
   - dependabot[bot]
