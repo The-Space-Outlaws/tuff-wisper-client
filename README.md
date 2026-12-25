@@ -1,5 +1,5 @@
 # tuff-wisper-client
-Wispcraft inside of Tuff Client!
+Wispcraft inside of Tuff Client + more Wispcraft stuff!
 
 ![memeee](src/assets/IMG_2215.gif)
 
