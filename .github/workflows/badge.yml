@@ -1,9 +1,19 @@
+name: Time Badge
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
 jobs:
   badge_job:
     runs-on: ubuntu-latest
     steps:
       - id: date
-        run: echo "##[set-output name=data;]$(date)"
+        run: echo "data=$(date -u '+%Y-%m-%d %H:%M UTC')" >> "$GITHUB_OUTPUT"
       - name: Time badge
         uses: RubbaBoy/BYOB@v1.3.0
         with:
