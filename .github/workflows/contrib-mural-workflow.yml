@@ -23,3 +23,13 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           config: .github/workflows/contrib-mural.yml
+# List the sources you want — writing one is what turns it on.
+contributors: entraptadoeztech      # this repository's contributors
+
+users:                    # plus anyone the API cannot see
+  - login: entraptadoeztech
+    name: Entrapta
+    role: Creator
+
+exclude:
+  - dependabot[bot]
