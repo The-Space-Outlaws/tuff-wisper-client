@@ -1,4 +1,5 @@
 name: Contributor Mural
+
 on:
   workflow_dispatch:
   schedule:
@@ -14,5 +15,11 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - uses: crystal-actions/contributor-mural@v1
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Generate contributor mural
+        uses: crystal-actions/contributor-mural@v1
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          config: .github/workflows/contrib-mural.yml
