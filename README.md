@@ -1,8 +1,6 @@
 # tuff-wisper-client
 Wispcraft inside of Tuff Client + more Wispcraft stuff!
 
-![time](https://byob.yarr.is/RubbaBoy/Example/time)
-
 ![memeee](src/assets/IMG_2215.gif)
 
 ## Credits
