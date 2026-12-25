@@ -4,6 +4,7 @@
 
 ## Issues
 - For some users the WASM versions of Tuff Client or regular versions of eaglercraft are blocked for them.
+- Zeus Client wispcraft not working?
 ### Fixes
 - Added Wispcraft js for the Tuff Client(26.3)
 ## Verisons
