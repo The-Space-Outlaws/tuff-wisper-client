@@ -1,0 +1,10 @@
+# List the sources you want — writing one is what turns it on.
+contributors: entraptadoeztech
+
+users:
+  - login: entraptadoeztech
+    name: Entrapta
+    role: Creator
+
+exclude:
+  - dependabot[bot]
