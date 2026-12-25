@@ -8,3 +8,10 @@ users:
 
 exclude:
   - dependabot[bot]
+  
+style: mosaic
+mosaic:
+  width: 480
+  base_cell: 56
+  tiers: [3, 2, 1]
+  gap: 3
