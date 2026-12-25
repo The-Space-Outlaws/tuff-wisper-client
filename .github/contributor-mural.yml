@@ -9,9 +9,8 @@ users:
 exclude:
   - dependabot[bot]
   
-style: mosaic
-mosaic:
+style: voronoi
+voronoi:
   width: 480
-  base_cell: 56
-  tiers: [3, 2, 1]
-  gap: 3
+  cell_size: 120
+  gap: 4
