@@ -8,13 +8,12 @@ users:
   - login: AstroBunnyStar
     role: TSO member
     name: AstroBunny
-style: grid
-grid:
-  columns: 6
-  avatar_size: 64
-  shape: circle
-  show_names: true
-  
+style: stencil
+stencil:
+  text: OPEN\nSOURCE
+  shape: square
+  pixel_size: 14
+  gap: 2
 exclude:
   - dependabot[bot]
 
