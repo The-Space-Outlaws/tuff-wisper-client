@@ -1,2 +1,16 @@
-- name: Send Push Notification
-  uses: techulus/push-github-action@1.2.1
+name: Test push every day
+uses: techulus/push-github-action@1.0.0
+on: 
+  schedule:
+    - cron: '* 0 * * *'
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Send Push Notification
+      env:
+        API_KEY: ${{ secrets.API_KEY }}
+        MESSAGE: "Test notification from GitHub XD"
