@@ -1,6 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="562" height="242" viewBox="0 0 562 242">
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="114" viewBox="0 0 370 114">
   <style>.mural-label{fill:#57606a}.mural-role{fill:#6e7781}.mural-title{fill:#24292f}.mural-bg{fill:transparent}.mural-ghost{fill:#57606a}@media (prefers-color-scheme:dark){.mural-label{fill:#8b949e}.mural-role{fill:#7d8590}.mural-title{fill:#e6edf3}.mural-bg{fill:transparent}.mural-ghost{fill:#8b949e}}</style>
   <g class="mural-ghost" opacity="0.38">
+    <circle cx="41" cy="9" r="4.34"/>
+    <circle cx="57" cy="9" r="4.34"/>
+    <circle cx="73" cy="9" r="4.34"/>
+    <circle cx="9" cy="25" r="4.34"/>
+    <circle cx="9" cy="41" r="4.34"/>
+    <circle cx="9" cy="57" r="4.34"/>
+    <circle cx="25" cy="57" r="4.34"/>
+    <circle cx="41" cy="57" r="4.34"/>
+    <circle cx="57" cy="57" r="4.34"/>
+    <circle cx="9" cy="73" r="4.34"/>
+    <circle cx="9" cy="89" r="4.34"/>
+    <circle cx="9" cy="105" r="4.34"/>
+    <circle cx="121" cy="9" r="4.34"/>
+    <circle cx="137" cy="9" r="4.34"/>
     <circle cx="153" cy="9" r="4.34"/>
     <circle cx="105" cy="25" r="4.34"/>
     <circle cx="169" cy="25" r="4.34"/>
@@ -15,159 +29,43 @@
     <circle cx="121" cy="105" r="4.34"/>
     <circle cx="137" cy="105" r="4.34"/>
     <circle cx="153" cy="105" r="4.34"/>
-    <circle cx="201" cy="9" r="4.34"/>
     <circle cx="217" cy="9" r="4.34"/>
     <circle cx="233" cy="9" r="4.34"/>
     <circle cx="249" cy="9" r="4.34"/>
+    <circle cx="265" cy="9" r="4.34"/>
     <circle cx="201" cy="25" r="4.34"/>
-    <circle cx="265" cy="25" r="4.34"/>
     <circle cx="201" cy="41" r="4.34"/>
-    <circle cx="265" cy="41" r="4.34"/>
-    <circle cx="201" cy="57" r="4.34"/>
     <circle cx="217" cy="57" r="4.34"/>
     <circle cx="233" cy="57" r="4.34"/>
     <circle cx="249" cy="57" r="4.34"/>
-    <circle cx="201" cy="73" r="4.34"/>
-    <circle cx="201" cy="89" r="4.34"/>
+    <circle cx="265" cy="73" r="4.34"/>
+    <circle cx="265" cy="89" r="4.34"/>
     <circle cx="201" cy="105" r="4.34"/>
-    <circle cx="297" cy="9" r="4.34"/>
+    <circle cx="217" cy="105" r="4.34"/>
+    <circle cx="233" cy="105" r="4.34"/>
+    <circle cx="249" cy="105" r="4.34"/>
     <circle cx="313" cy="9" r="4.34"/>
     <circle cx="329" cy="9" r="4.34"/>
     <circle cx="345" cy="9" r="4.34"/>
     <circle cx="361" cy="9" r="4.34"/>
     <circle cx="297" cy="25" r="4.34"/>
     <circle cx="297" cy="41" r="4.34"/>
-    <circle cx="297" cy="57" r="4.34"/>
     <circle cx="313" cy="57" r="4.34"/>
     <circle cx="329" cy="57" r="4.34"/>
     <circle cx="345" cy="57" r="4.34"/>
-    <circle cx="297" cy="73" r="4.34"/>
-    <circle cx="297" cy="89" r="4.34"/>
+    <circle cx="361" cy="73" r="4.34"/>
+    <circle cx="361" cy="89" r="4.34"/>
     <circle cx="297" cy="105" r="4.34"/>
     <circle cx="313" cy="105" r="4.34"/>
     <circle cx="329" cy="105" r="4.34"/>
     <circle cx="345" cy="105" r="4.34"/>
-    <circle cx="361" cy="105" r="4.34"/>
-    <circle cx="393" cy="9" r="4.34"/>
-    <circle cx="457" cy="9" r="4.34"/>
-    <circle cx="393" cy="25" r="4.34"/>
-    <circle cx="409" cy="25" r="4.34"/>
-    <circle cx="457" cy="25" r="4.34"/>
-    <circle cx="393" cy="41" r="4.34"/>
-    <circle cx="425" cy="41" r="4.34"/>
-    <circle cx="457" cy="41" r="4.34"/>
-    <circle cx="393" cy="57" r="4.34"/>
-    <circle cx="425" cy="57" r="4.34"/>
-    <circle cx="457" cy="57" r="4.34"/>
-    <circle cx="393" cy="73" r="4.34"/>
-    <circle cx="441" cy="73" r="4.34"/>
-    <circle cx="457" cy="73" r="4.34"/>
-    <circle cx="393" cy="89" r="4.34"/>
-    <circle cx="457" cy="89" r="4.34"/>
-    <circle cx="393" cy="105" r="4.34"/>
-    <circle cx="457" cy="105" r="4.34"/>
-    <circle cx="25" cy="137" r="4.34"/>
-    <circle cx="41" cy="137" r="4.34"/>
-    <circle cx="57" cy="137" r="4.34"/>
-    <circle cx="73" cy="137" r="4.34"/>
-    <circle cx="9" cy="153" r="4.34"/>
-    <circle cx="9" cy="169" r="4.34"/>
-    <circle cx="25" cy="185" r="4.34"/>
-    <circle cx="41" cy="185" r="4.34"/>
-    <circle cx="57" cy="185" r="4.34"/>
-    <circle cx="73" cy="201" r="4.34"/>
-    <circle cx="73" cy="217" r="4.34"/>
-    <circle cx="9" cy="233" r="4.34"/>
-    <circle cx="25" cy="233" r="4.34"/>
-    <circle cx="41" cy="233" r="4.34"/>
-    <circle cx="57" cy="233" r="4.34"/>
-    <circle cx="121" cy="137" r="4.34"/>
-    <circle cx="137" cy="137" r="4.34"/>
-    <circle cx="153" cy="137" r="4.34"/>
-    <circle cx="105" cy="153" r="4.34"/>
-    <circle cx="169" cy="153" r="4.34"/>
-    <circle cx="105" cy="169" r="4.34"/>
-    <circle cx="169" cy="169" r="4.34"/>
-    <circle cx="105" cy="185" r="4.34"/>
-    <circle cx="169" cy="185" r="4.34"/>
-    <circle cx="105" cy="201" r="4.34"/>
-    <circle cx="169" cy="201" r="4.34"/>
-    <circle cx="105" cy="217" r="4.34"/>
-    <circle cx="169" cy="217" r="4.34"/>
-    <circle cx="121" cy="233" r="4.34"/>
-    <circle cx="137" cy="233" r="4.34"/>
-    <circle cx="153" cy="233" r="4.34"/>
-    <circle cx="201" cy="137" r="4.34"/>
-    <circle cx="265" cy="137" r="4.34"/>
-    <circle cx="201" cy="153" r="4.34"/>
-    <circle cx="265" cy="153" r="4.34"/>
-    <circle cx="201" cy="169" r="4.34"/>
-    <circle cx="265" cy="169" r="4.34"/>
-    <circle cx="201" cy="185" r="4.34"/>
-    <circle cx="265" cy="185" r="4.34"/>
-    <circle cx="201" cy="201" r="4.34"/>
-    <circle cx="265" cy="201" r="4.34"/>
-    <circle cx="201" cy="217" r="4.34"/>
-    <circle cx="265" cy="217" r="4.34"/>
-    <circle cx="217" cy="233" r="4.34"/>
-    <circle cx="233" cy="233" r="4.34"/>
-    <circle cx="249" cy="233" r="4.34"/>
-    <circle cx="297" cy="137" r="4.34"/>
-    <circle cx="313" cy="137" r="4.34"/>
-    <circle cx="329" cy="137" r="4.34"/>
-    <circle cx="345" cy="137" r="4.34"/>
-    <circle cx="297" cy="153" r="4.34"/>
-    <circle cx="361" cy="153" r="4.34"/>
-    <circle cx="297" cy="169" r="4.34"/>
-    <circle cx="361" cy="169" r="4.34"/>
-    <circle cx="297" cy="185" r="4.34"/>
-    <circle cx="313" cy="185" r="4.34"/>
-    <circle cx="329" cy="185" r="4.34"/>
-    <circle cx="345" cy="185" r="4.34"/>
-    <circle cx="297" cy="201" r="4.34"/>
-    <circle cx="329" cy="201" r="4.34"/>
-    <circle cx="297" cy="217" r="4.34"/>
-    <circle cx="345" cy="217" r="4.34"/>
-    <circle cx="297" cy="233" r="4.34"/>
-    <circle cx="361" cy="233" r="4.34"/>
-    <circle cx="409" cy="137" r="4.34"/>
-    <circle cx="425" cy="137" r="4.34"/>
-    <circle cx="441" cy="137" r="4.34"/>
-    <circle cx="393" cy="153" r="4.34"/>
-    <circle cx="457" cy="153" r="4.34"/>
-    <circle cx="393" cy="169" r="4.34"/>
-    <circle cx="393" cy="185" r="4.34"/>
-    <circle cx="393" cy="201" r="4.34"/>
-    <circle cx="393" cy="217" r="4.34"/>
-    <circle cx="457" cy="217" r="4.34"/>
-    <circle cx="409" cy="233" r="4.34"/>
-    <circle cx="425" cy="233" r="4.34"/>
-    <circle cx="441" cy="233" r="4.34"/>
-    <circle cx="489" cy="137" r="4.34"/>
-    <circle cx="505" cy="137" r="4.34"/>
-    <circle cx="521" cy="137" r="4.34"/>
-    <circle cx="537" cy="137" r="4.34"/>
-    <circle cx="553" cy="137" r="4.34"/>
-    <circle cx="489" cy="153" r="4.34"/>
-    <circle cx="489" cy="169" r="4.34"/>
-    <circle cx="489" cy="185" r="4.34"/>
-    <circle cx="505" cy="185" r="4.34"/>
-    <circle cx="521" cy="185" r="4.34"/>
-    <circle cx="537" cy="185" r="4.34"/>
-    <circle cx="489" cy="201" r="4.34"/>
-    <circle cx="489" cy="217" r="4.34"/>
-    <circle cx="489" cy="233" r="4.34"/>
-    <circle cx="505" cy="233" r="4.34"/>
-    <circle cx="521" cy="233" r="4.34"/>
-    <circle cx="537" cy="233" r="4.34"/>
-    <circle cx="553" cy="233" r="4.34"/>
   </g>
   <a href="https://github.com/entraptadoeztech" target="_blank">
     <title>Entrapta (@entraptadoeztech) · Creator</title>
-    <image href="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIABwAHAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/AK+pzXP9o3wN5cKWmk2/vWOeSePTrj8KwJLq/QvIt3PuBP8Ay0b/ABrcn0y61DxLJbW8LSBpXJZ32gYOTzg/5NUdXtDa3dxCbeSDAz5byByOP7wAyD1HHQiqjbY0lHZruVJF1mwitZ7i9uDFeoXixMSeDz3zXceC7+8XSJw9zO5+0tgtIScbVrk7SG4u2jku5pXSMFYTIfkXjkD0HsK6Pw8ptrOeLgYnP4/KtTF6HTjYKM7devr/AF20M6bV3sNRluIGXzo5mC7hnbg8/nW/ZP8AblbUNV06GKWZFLkxg+ZGV27vm+791jxjjFczYo0vjGaISNHm4lG5QCR971BH6Va8eXtzZpa6ckpeOVPPkkkAZ3fdjJP4dsflWdSF2ki6U4xouTV3cmfbHmGJ1kVPlAJH3e5B9MEVa0SQTW9wygBfOIHOeirXI/aZpbOAPIeE28ccV1Xg/wDeaVOzdftB/wDQVrVRsck58x//2Q==" x="114" y="2" width="14" height="14" preserveAspectRatio="xMidYMid slice"/>
+    <image href="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIABwAHAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/AK+pzXP9o3wN5cKWmk2/vWOeSePTrj8KwJLq/QvIt3PuBP8Ay0b/ABrcn0y61DxLJbW8LSBpXJZ32gYOTzg/5NUdXtDa3dxCbeSDAz5byByOP7wAyD1HHQiqjbY0lHZruVJF1mwitZ7i9uDFeoXixMSeDz3zXceC7+8XSJw9zO5+0tgtIScbVrk7SG4u2jku5pXSMFYTIfkXjkD0HsK6Pw8ptrOeLgYnP4/KtTF6HTjYKM7devr/AF20M6bV3sNRluIGXzo5mC7hnbg8/nW/ZP8AblbUNV06GKWZFLkxg+ZGV27vm+791jxjjFczYo0vjGaISNHm4lG5QCR971BH6Va8eXtzZpa6ckpeOVPPkkkAZ3fdjJP4dsflWdSF2ki6U4xouTV3cmfbHmGJ1kVPlAJH3e5B9MEVa0SQTW9wygBfOIHOeirXI/aZpbOAPIeE28ccV1Xg/wDeaVOzdftB/wDQVrVRsck58x//2Q==" x="2" y="2" width="14" height="14" preserveAspectRatio="xMidYMid slice"/>
   </a>
   <a href="https://github.com/AstroBunnyStar" target="_blank">
     <title>AstroBunny (@AstroBunnyStar) · TSO member</title>
-    <image href="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIABwAHAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/AC2tAbN1Co0uc4I6j0FOit1CMCGC7sj8qv29u322Jn+VFbnitC7ggNnNKySMI0L4iGWOOwHc1vVxVatd336ERpwhbQ5W7tIxlo8j1BrKeEbjwK3pVPkw3CFjDKoZd6lTg9iD0NRlbaMlTAjEd3JyfyxXoYbOIwpuOIeqMqmDcpXpbHUeV5iOE6jkGoLnUI4bciXKkcE+9ZOj31w2oyWzPmMRluevXFGrMZWS3bGyZgrY64ryJ2UeY3jduzIdW1WK4CJC3nY5wlZkv2gSHepRu6kdKu2/yRLcDG5GGBjjgjiiRmuJDM7HfJ8zYArzqlRTTfW52w9zQ//Z" x="130" y="2" width="14" height="14" preserveAspectRatio="xMidYMid slice"/>
+    <image href="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIABwAHAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/AC2tAbN1Co0uc4I6j0FOit1CMCGC7sj8qv29u322Jn+VFbnitC7ggNnNKySMI0L4iGWOOwHc1vVxVatd336ERpwhbQ5W7tIxlo8j1BrKeEbjwK3pVPkw3CFjDKoZd6lTg9iD0NRlbaMlTAjEd3JyfyxXoYbOIwpuOIeqMqmDcpXpbHUeV5iOE6jkGoLnUI4bciXKkcE+9ZOj31w2oyWzPmMRluevXFGrMZWS3bGyZgrY64ryJ2UeY3jduzIdW1WK4CJC3nY5wlZkv2gSHepRu6kdKu2/yRLcDG5GGBjjgjiiRmuJDM7HfJ8zYArzqlRTTfW52w9zQ//Z" x="18" y="2" width="14" height="14" preserveAspectRatio="xMidYMid slice"/>
   </a>
 </svg>
