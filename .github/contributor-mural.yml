@@ -10,7 +10,7 @@ users:
     name: AstroBunny
 style: stencil
 stencil:
-  text: "OPEN\nSOURCE"
+  text: "FOSS"
   shape: square
   pixel_size: 14
   gap: 2
