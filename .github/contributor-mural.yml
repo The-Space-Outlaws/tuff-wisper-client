@@ -8,12 +8,12 @@ users:
   - login: AstroBunnyStar
     role: TSO member
     name: AstroBunny
-style: stencil
-stencil:
-  text: "FOSS"
-  shape: square
-  pixel_size: 14
-  gap: 2
+style: grid
+grid:
+  columns: 6
+  avatar_size: 64
+  shape: circle
+  show_names: true
 exclude:
   - dependabot[bot]
 
