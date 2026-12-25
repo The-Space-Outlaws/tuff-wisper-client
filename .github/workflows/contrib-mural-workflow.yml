@@ -1,6 +1,9 @@
 name: Contributor Mural
 
 on:
+  push:
+    paths:
+      - ".github/contributor-mural.yml"
   workflow_dispatch:
   schedule:
     - cron: "0 3 * * 0"
