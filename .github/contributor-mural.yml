@@ -4,7 +4,7 @@ contributors:
 users:
   - login: entraptadoeztech
     name: Entrapta
-    role: Creator
+    role: creator
 style: grid
 grid:
   columns: 6
