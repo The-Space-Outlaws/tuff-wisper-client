@@ -5,9 +5,6 @@ users:
   - login: entraptadoeztech
     name: Entrapta
     role: Creator
-  - login: AstroBunnyStar
-    role: TSO member
-    name: AstroBunny
 style: grid
 grid:
   columns: 6
