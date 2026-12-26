@@ -7,7 +7,6 @@ Wispcraft inside of Tuff Client + more Wispcraft stuff!
 This project would not have existed without these people/groups
 - [Mercury Workshop](https://github.com/MercuryWorkshop)
 - [Tuff Network developers & the group](https://github.com/TuffNetwork)
-- [AstroBunnyStar](https://github.com/AstroBunnyStar)
 ## Contributor Mural!
 ![Contributor Mural](CONTRIBUTOR_MURAL.svg)
 ## Notes
