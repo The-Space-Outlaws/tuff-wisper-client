@@ -1,2 +1,2 @@
 ## Server Info
-**⚠️Idea canceled right now :(⚠️**
+**⚠️Coming soon!!!⚠️**
