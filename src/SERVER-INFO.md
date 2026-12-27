@@ -1,2 +1,2 @@
 ## Server Info
-**⚠️Coming soon!!!⚠️**
+**⚠️Coming very soon!!!⚠️**
