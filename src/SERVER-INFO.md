@@ -1,4 +1,5 @@
-## Server Info
-**⚠️Coming very soon!!!⚠️**
-
-*Wispercraft should hopefully let us use regular Minecraft servers, so that’s a win…* 
+# Server Info
+**Servers are fully working!!!**
+*All because of the wisp protocol* 
+## 26.3(or any other version)
+Address: wss://spaceoutlawzsmp.falix.gg 
