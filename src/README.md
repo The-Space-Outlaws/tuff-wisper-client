@@ -14,6 +14,8 @@
 - 26.3(Wispercraft WASM)
 - 26.2(eaglercraft)
 - 26.2(wispcraft)
+- 1.21(eaglercraft JavaScript)
+- 1.21(wispcraft JavaScript) 
 - 1.12(eaglercraft)
 - 1.12(wispcraft)
 - 1.8(eaglercraft)
